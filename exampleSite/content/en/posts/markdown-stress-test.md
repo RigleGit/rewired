@@ -100,9 +100,8 @@ This sentence has a footnote.[^1]
 
 ## Basic HTML
 
-<details>
-<summary>Expandable block</summary>
+{{< details "Expandable block" >}}
 
 This content is inside a `details` block. It helps check whether the theme styles it nicely or at least does not break.
 
-</details>
+{{< /details >}}

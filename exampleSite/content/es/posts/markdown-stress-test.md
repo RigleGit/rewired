@@ -100,9 +100,8 @@ Este texto tiene una nota al pie.[^1]
 
 ## HTML básico
 
-<details>
-<summary>Bloque desplegable</summary>
+{{< details "Bloque desplegable" >}}
 
 Este contenido está dentro de un `details`. Sirve para ver si el tema lo estiliza decentemente o si al menos no se rompe.
 
-</details>
+{{< /details >}}

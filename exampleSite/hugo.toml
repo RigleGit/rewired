@@ -100,7 +100,7 @@ defaultContentLanguageInSubdir = false
     "A dark, minimal, terminal-inspired Hugo theme.",
     "Built for personal blogs, projects, and technical portfolios.",
   ]
-  tagline = "I write on the [blog](/en/posts/), share [projects](/en/projects/), and keep a simple personal website."
+  tagline = "I write on the [blog](/posts/), share [projects](/projects/), and keep a simple personal website."
 
 [languages.en.params.footer]
   text = 'rewired // made with ♥ and [Hugo](https://gohugo.io/)'
